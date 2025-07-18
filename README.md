@@ -1,5 +1,5 @@
 # TimetableGenerateTEST
-# My program is, as described in my analysis, aiming to create an efficient timetable system that helps students revise.
+My program is, as described in my analysis, aiming to create an efficient timetable system that helps students revise.
 # Overall this program is a revision scheduling tool that helps users plan their study sessions by selecting a subject, rating their confidence level for each topic, and allocating their study time on a weekly timetable.The program then assigns tasks to each time slot based on the topic confidence level rating, start date, and deadline, and also assigns tests at specific intervals.The final timetable is displayed as a grid on the screen, showing topics and assigned tasks in the chosen study period cell, along with the possibility of achieving the user's target grade.
 # Therefore my program can be split into 4 stages:
 # • Input information(subject, current grade, target grade, revision start date, deadline, study time)
